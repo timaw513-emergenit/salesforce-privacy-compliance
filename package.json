@@ -1,0 +1,12 @@
+{
+  "name": "salesforce-privacy-compliance-backend",
+  "version": "1.0.0",
+  "main": "server-standalone.js",
+  "scripts": {
+    "start": "node server-standalone.js"
+  },
+  "dependencies": {
+    "express": "4.18.3",
+    "dotenv": "16.0.3"
+  }
+}
